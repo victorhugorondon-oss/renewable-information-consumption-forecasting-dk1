@@ -26,7 +26,12 @@ preferred-citation:
   type: article
   title: "The Horizon-Dependent Value of Renewable Information for Electricity Consumption Forecasting in Sustainable Power Systems: A Hybrid Ensemble Approach for Western Denmark (DK1)"
   journal: "Sustainability"
-  status: in-press
+  year: 2026
+  volume: 18
+  issue: 23
+  start: "12433"
+  doi: "10.3390/su182312433"
+  url: "https://doi.org/10.3390/su182312433"
   authors:
     - family-names: "Rondón Cordero"
       given-names: "Victor Hugo"

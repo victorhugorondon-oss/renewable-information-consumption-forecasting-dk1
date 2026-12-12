@@ -1,13 +1,24 @@
 # The Horizon-Dependent Value of Renewable Information for Electricity Consumption Forecasting
 
-**A hybrid ensemble approach for Western Denmark (DK1)** · Code and data for the article accepted in *Sustainability* (MDPI)
+**A hybrid ensemble approach for Western Denmark (DK1)** · Code and data for the article published in *Sustainability* 18(23), 12433 (2026)
 
+[![DOI](https://img.shields.io/badge/DOI-10.3390%2Fsu182312433-blue)](https://doi.org/10.3390/su182312433)
 ![Python](https://img.shields.io/badge/Python-3-blue)
 ![Models](https://img.shields.io/badge/models-XGBoost%20%7C%20LightGBM%20%7C%20Ridge%20%7C%20TFT-informational)
 ![License](https://img.shields.io/badge/code%20license-MIT-green)
-![Status](https://img.shields.io/badge/Sustainability-accepted%20(in%20press)-orange)
 
 How much does information on wind and solar generation actually improve electricity consumption forecasts, and at which forecast horizons does it pay off? This repository reproduces every table and figure of the article, from raw public data to the final hybrid ensemble.
+
+📄 **Article:** [doi.org/10.3390/su182312433](https://doi.org/10.3390/su182312433)
+
+## Key findings
+
+- **Day-ahead (issued at 13:00):** adding lagged renewable generation to XGBoost did not improve accuracy (base model: RMSE 213.79 MWh/h, MAE 155.10 MWh/h).
+- **Ex post upper bound:** with contemporaneous renewable data, which no real forecast issued in advance can use, RMSE would drop from 214.49 to 138.89 MWh/h.
+- **Day-ahead wind and solar forecasts** reduced RMSE by 9.9%.
+- **By horizon:** renewable information reduced RMSE by 2.9–5.0% at 36–48 h; between 1 and 24 h the gain was not statistically significant.
+- **Hybrid ensemble:** HYB_ALL reduced RMSE by 1.6–3.6% relative to XGBoost, but beat a simple four-model average significantly only at 12 h.
+- **DK2 robustness check:** lagged renewables did not help day-ahead forecasts, but did help at 1–3 h horizons.
 
 ---
 
@@ -38,6 +49,12 @@ How much does information on wind and solar generation actually improve electric
 </p>
 
 *Weight of each component model in HYB_ALL by horizon, without (E1) and with (E2) lagged renewable information.*
+
+<p align="center">
+  <img src="figures/fig11_shap_share_by_horizon.png" width="640" alt="Share of the total mean absolute SHAP value attributed to renewable features, by forecast horizon">
+</p>
+
+*SHAP attribution: share of the total mean |SHAP| attributed to the renewable features, by forecast horizon.*
 
 ## Repository structure
 
@@ -102,9 +119,22 @@ The data come from public sources and are redistributed here for reproducibility
 
 If you use this code or data, please cite the article:
 
-> Rondón Cordero, V. H., Montuori, L., & Alcázar-Ortega, M. The Horizon-Dependent Value of Renewable Information for Electricity Consumption Forecasting in Sustainable Power Systems: A Hybrid Ensemble Approach for Western Denmark (DK1). *Sustainability* (in press).
+> Rondón Cordero, V. H., Montuori, L., & Alcázar-Ortega, M. (2026). The Horizon-Dependent Value of Renewable Information for Electricity Consumption Forecasting in Sustainable Power Systems: A Hybrid Ensemble Approach for Western Denmark (DK1). *Sustainability*, 18(23), 12433. https://doi.org/10.3390/su182312433
 
-The DOI will be added here once the article is published. A `CITATION.cff` file is included so GitHub can generate the citation for you.
+```bibtex
+@article{rondon2026horizon,
+  title   = {The Horizon-Dependent Value of Renewable Information for Electricity Consumption Forecasting in Sustainable Power Systems: A Hybrid Ensemble Approach for Western Denmark (DK1)},
+  author  = {Rond{\'o}n Cordero, Victor Hugo and Montuori, Lina and Alc{\'a}zar-Ortega, Manuel},
+  journal = {Sustainability},
+  volume  = {18},
+  number  = {23},
+  pages   = {12433},
+  year    = {2026},
+  doi     = {10.3390/su182312433}
+}
+```
+
+A `CITATION.cff` file is also included, so GitHub shows a "Cite this repository" button.
 
 ## Author
 
