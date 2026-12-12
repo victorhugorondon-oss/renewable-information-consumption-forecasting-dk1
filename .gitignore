@@ -1,0 +1,15 @@
+# Unzipped data and generated outputs
+datos_revision_sustainability/
+salidas_v2_*/
+
+# Helper module written by Block 0
+dk_utils.py
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
