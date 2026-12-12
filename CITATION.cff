@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Code and data for: The Horizon-Dependent Value of Renewable Information for Electricity Consumption Forecasting in Sustainable Power Systems"
+type: software
+license: MIT
+authors:
+  - family-names: "Rondón Cordero"
+    given-names: "Victor Hugo"
+    orcid: "https://orcid.org/0000-0002-8647-5909"
+    affiliation: "Institute for Energy Engineering, Universitat Politècnica de València"
+  - family-names: "Montuori"
+    given-names: "Lina"
+    affiliation: "Institute for Energy Engineering, Universitat Politècnica de València"
+  - family-names: "Alcázar-Ortega"
+    given-names: "Manuel"
+    affiliation: "Institute for Energy Engineering, Universitat Politècnica de València"
+keywords:
+  - electricity consumption forecasting
+  - renewable energy
+  - machine learning
+  - ensemble learning
+  - XGBoost
+  - Temporal Fusion Transformer
+  - Denmark
+preferred-citation:
+  type: article
+  title: "The Horizon-Dependent Value of Renewable Information for Electricity Consumption Forecasting in Sustainable Power Systems: A Hybrid Ensemble Approach for Western Denmark (DK1)"
+  journal: "Sustainability"
+  status: in-press
+  authors:
+    - family-names: "Rondón Cordero"
+      given-names: "Victor Hugo"
+    - family-names: "Montuori"
+      given-names: "Lina"
+    - family-names: "Alcázar-Ortega"
+      given-names: "Manuel"
